@@ -1,0 +1,1088 @@
+   /*========== Global Settings========== */
+
+   *,
+   *::after,
+   *::before {
+       margin: 0;
+       padding: 0;
+       box-sizing: border-box;
+       border: none;
+   }
+
+   img {
+       width: 100%;
+       display: block;
+   }
+
+   .container {
+       width: 85%;
+       margin-inline: auto;
+   }
+
+   ul {
+       list-style: none;
+   }
+
+   a {
+       text-decoration: none;
+
+   }
+
+   html {
+       scroll-behavior: smooth;
+   }
+
+   /* =====End of global Settings========== */
+
+   /* -- start of nav-section -- */
+   .nav-section {
+       background-color: white;
+       position: fixed;
+       top: 0;
+       left: 0;
+       right: 0;
+       z-index: 999999;
+       padding: 25px;
+   }
+
+   /*nav  container */
+   .nav-section .container {
+
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+   }
+
+   /* nav logo */
+
+   .nav-logo {
+       position: relative;
+       font-size: 15px;
+       font-weight: 600;
+       font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+
+   }
+
+   .nav-logo ::after {
+       content: '';
+       background-color: maroon;
+       width: 6px;
+       height: 6px;
+       position: absolute;
+       top: 70%;
+       border-radius: 50%;
+
+   }
+
+   .nav-logo a {
+       color: #212529;
+   }
+
+
+   /* nav  links    */
+
+   .nav-links {
+       width: 30%;
+
+   }
+
+   .nav-links ul {
+
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+       font-size: 18px;
+       font-weight: 600;
+       font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+   }
+
+   .nav-links ul li a {
+       color: #7f7f90;
+       transition: all 400ms;
+       overflow: hidden;
+
+   }
+
+   .nav-links ul li a span {
+       color: #212529;
+       border-bottom: 2px solid maroon;
+   }
+
+   a.chefs-link:hover {
+       color: #212529;
+       border-bottom: 2px solid maroon;
+
+   }
+
+   a.gallery-link:hover {
+       color: #212529;
+       border-bottom: 2px solid maroon;
+
+   }
+
+   a.contact-link:hover {
+       color: #212529;
+       border-bottom: 2px solid maroon;
+
+   }
+
+
+
+
+
+
+
+
+   /* dark mode */
+
+
+   .nav-mode button {
+       background-color: transparent;
+       font-size: 20px;
+
+   }
+
+
+   /* --end of nav-section --*/
+
+   /* start of home-section */
+   #home-section {
+       background-color: #eee;
+       height: 100vh;
+       display: flex;
+       align-items: end;
+       margin-bottom: 40px;
+   }
+
+   /* home container */
+
+   #home-section .container {
+
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+
+   }
+
+   /* home content */
+
+   .home-content {
+
+       width: 40%;
+
+   }
+
+   .home-content h2 {
+       color: #37373f;
+       font-size: 50px;
+       font-family: "Amatic SC", sans-serif;
+       margin-bottom: 25px;
+
+
+   }
+
+   .home-content p {
+       color: #4f4f5a;
+       line-height: 1.6;
+       margin-block: 20px;
+       font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+   }
+
+   /* home content buttons */
+   .home-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   }
+
+   .home-content button {
+       background-color: maroon;
+       padding: 12px 25px;
+       border-radius: 0 640px 640px;
+       margin-right: 40px;
+
+
+
+   }
+
+   .home-content button:hover {
+       background-color: rgb(233, 19, 19);
+   }
+
+   .home-content button a {
+       color: aliceblue;
+
+   }
+
+   .home-content a {
+       color: #212529;
+       font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+   }
+
+   .home-content a i {
+       border-bottom: 5px solid transparent;
+       border-right: 5px solid transparent;
+       border-top: 5px solid maroon;
+       border-left: 5px solid maroon;
+       border-radius: 50%;
+       font-size: 35px;
+   }
+
+   .home-content a:hover {
+       color: rgb(233, 19, 19);
+   }
+
+   /* home image */
+   .home-image {
+
+       width: 40%;
+       margin: 35px;
+   }
+
+   .home-image img:hover {
+       animation: shake .5s infinite;
+   }
+
+   @keyframes shake {
+       0% {
+           transform: translate(1px, 1px) rotate(0deg);
+       }
+       10%{
+        transform: translate(-1px,-2px) rotate(-1deg);
+       }
+       20%{
+        transform: translate(-3px,0px) rotate(1deg);
+       }
+       30%{
+        transform: translate(3px,2px) rotate(0deg);
+       }
+       40%{
+        transform: translate(1px,-1px) rotate(1deg);
+       }
+       50%{
+        transform: translate(-1px,2px) rotate(-1deg);
+       }
+       60%{
+        transform: translate(-3px,1px) rotate(0deg);
+       }
+       70%{
+           transform: translate(3px,1px) rotate(-1deg)
+       }
+       80%{
+          transform: translate(-1px,-1px) rotate(1deg)
+       }
+       90%{
+          transform: translate(1px,2px) rotate(0deg)
+       }
+       100%{
+          transform: translate(1px,-2px) rotate(-1deg)
+       }
+
+
+   }
+
+
+
+
+   /* end of home-section */
+
+   /* start of chefs-section */
+   #chefs-section {
+
+       padding-bottom: 30px;
+
+   }
+
+   /* chefs -header */
+   .chefs-head {
+
+       text-align: center;
+       margin-top: 40px;
+       padding: 40px;
+   }
+
+   .chefs-head h2 {
+       color: #7f7f90;
+       font-weight: 400;
+       font-size: 14px;
+       font-family: "Inter", sans-serif;
+
+   }
+
+   .chefs-head p {
+       font-size: 40px;
+       color: #212529;
+       font-family: "Amatic SC", sans-serif;
+
+   }
+
+   .chefs-head p span {
+       color: maroon;
+   }
+
+   /* chefs container */
+   #chefs-section .container {
+
+       display: flex;
+       justify-content: space-between;
+       margin-bottom: 40px;
+   }
+
+   /* chefs-items-outter */
+   .item1-outter,
+   .item2-outter,
+   .item3-outter {
+       width: 33.333%;
+       padding: 15px;
+       margin-bottom: 40px;
+       ;
+
+   }
+
+   /* chefs-items-inner */
+   .item1-inner,
+   .item2-inner,
+   .item3-inner {
+       border-radius: 10px;
+       position: relative;
+       box-shadow: 3px 3px 15px 0px rgba(0, 0, 0, 0.1);
+       padding-bottom: 20px;
+       overflow: hidden;
+       transition: all 400ms;
+
+   }
+
+   .item1-inner:hover {
+       transform: scale(1.09);
+   }
+
+   .item2-inner:hover {
+       transform: scale(1.09);
+   }
+
+   .item3-inner:hover {
+       transform: scale(1.09);
+   }
+
+
+
+
+   /* chefs-items-images */
+   .item1-image img,
+   .item2-image img,
+   .item3-image img {
+       border-radius: 10px;
+       margin-bottom: 20px;
+   }
+
+
+   /* chefs-item-text */
+
+   .item1-text,
+   .item2-text,
+   .item3-text {
+       text-align: center;
+
+       line-height: 30px;
+
+   }
+
+   .item1-text h3,
+   .item2-text h3,
+   .item3-text h3 {
+       font-size: 18px;
+       font-family: "Inter", sans-serif;
+       color: #212529;
+
+   }
+
+   .item1-text p,
+   .item2-text p,
+   .item3-text p {
+
+       font-size: 15px;
+       font-style: italic;
+       color: #7f7f90;
+
+
+   }
+
+
+   /* chefs -items-icons */
+   .item1-icons,
+   .item2-icons,
+   .item3-icons {
+       background-color: #ffffff4d;
+       display: flex;
+       flex-flow: column wrap;
+       position: absolute;
+       top: 30px;
+       right: -50px;
+       padding: 10px;
+       border-radius: 5px;
+       transition: all 1s;
+
+   }
+
+   .item1-inner:hover .item1-icons {
+       right: 10px;
+   }
+
+   .item2-inner:hover .item2-icons {
+       right: 10px;
+   }
+
+
+   .item3-inner:hover .item3-icons {
+       right: 10px;
+   }
+
+   .item1-icons i,
+   .item2-icons i,
+   .item3-icons i {
+
+       font-size: 18px;
+       padding: 10px 5px;
+       color: #37373f66;
+   }
+
+   /* end of chefs-section */
+
+   /* start of Gallery-section */
+   #gallery-section {
+       background-color: #eee;
+       padding-block: 40px;
+   }
+
+   /* gallery- header */
+   .gallery-head {
+
+       text-align: center;
+       padding: 40px;
+   }
+
+   .gallery-head h2 {
+
+       color: #7f7f90;
+       font-weight: 400;
+       font-size: 14px;
+       font-family: "Inter", sans-serif;
+       padding-block: 10px;
+
+   }
+
+   .gallery-head p {
+
+       font-size: 35px;
+       font-family: "Amatic SC", sans-serif;
+       color: #212529;
+   }
+
+   .gallery-head span {
+       color: maroon;
+   }
+
+   /* gallery container */
+   /*gallery- grid-part */
+   #gallery-section .container {
+       margin-bottom: 50px;
+       height: 150vh;
+       display: grid;
+       grid-auto-flow: row;
+       grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+       grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+       gap: 20px 20px;
+
+       grid-template-areas:
+           "Pizza Pizza Pizza Pizza Beef-steaks Beef-steaks Beef-steaks Beef-steaks  Burger Burger Burger Burger"
+           "Pizza Pizza Pizza Pizza Beef-steaks Beef-steaks Beef-steaks Beef-steaks Burger Burger Burger Burger"
+           " Levitation-pizza Levitation-pizza Levitation-pizza Levitation-pizza Beef-steaks Beef-steaks Beef-steaks Beef-steaks Crispy-Fried-Chicken Crispy-Fried-Chicken Crispy-Fried-Chicken Crispy-Fried-Chicken"
+           "Levitation-pizza Levitation-pizza Levitation-pizza Levitation-pizza Beef-steaks Beef-steaks Beef-steaks Beef-steaks Crispy-Fried-Chicken Crispy-Fried-Chicken Crispy-Fried-Chicken Crispy-Fried-Chicken"
+           "Levitation-pizza Levitation-pizza Levitation-pizza Levitation-pizza Beef-steaks Beef-steaks Beef-steaks Beef-steaks Lyulya-kebab Lyulya-kebab Lyulya-kebab Lyulya-kebab"
+           "Levitation-pizza Levitation-pizza Levitation-pizza Levitation-pizza Frittata Frittata Frittata Frittata Lyulya-kebab Lyulya-kebab Lyulya-kebab Lyulya-kebab"
+           ". . . . Frittata Frittata Frittata Frittata  Lyulya-kebab Lyulya-kebab Lyulya-kebab Lyulya-kebab"
+           ". . . . Frittata Frittata Frittata Frittata . . . .";
+   }
+
+   .Pizza {
+       grid-area: Pizza;
+       background-image: url(./../images/imgi_5_meal-1.jpg);
+       background-position: center center;
+       background-size: cover;
+       border: 4px solid #fff;
+       position: relative;
+
+
+   }
+
+   .Beef-steaks {
+       grid-area: Beef-steaks;
+       background-image: url(./../images/imgi_7_meal-2.jpg);
+       background-position: center center;
+       background-size: cover;
+       border: 4px solid #fff;
+       position: relative;
+
+
+   }
+
+
+
+   .Burger {
+       grid-area: Burger;
+       background-image: url(./../images/imgi_9_meal-3.jpg);
+       background-position: center center;
+       background-size: cover;
+       border: 4px solid #fff;
+       position: relative;
+
+
+   }
+
+
+   .Levitation-pizza {
+       grid-area: Levitation-pizza;
+       background-image: url(./../images/imgi_6_meal-4.jpg);
+       background-position: center center;
+       background-size: cover;
+       border: 4px solid #fff;
+       position: relative;
+
+
+   }
+
+
+   .Crispy-Fried-Chicken {
+       grid-area: Crispy-Fried-Chicken;
+       background-image: url(./../images/imgi_10_meal-5.jpg);
+       background-position: center center;
+       background-size: cover;
+       border: 4px solid #fff;
+       position: relative;
+
+
+   }
+
+   .Frittata {
+       grid-area: Frittata;
+       background-image: url(./../images/imgi_8_meal-7.jpg);
+       background-position: center center;
+       background-size: cover;
+       border: 4px solid #fff;
+       position: relative;
+
+
+
+   }
+
+
+   .Lyulya-kebab {
+       grid-area: Lyulya-kebab;
+       background-image: url(./../images/imgi_11_meal-6.jpg);
+       background-position: center center;
+       background-size: cover;
+       border: 4px solid #fff;
+       position: relative;
+
+
+
+   }
+
+   /* gallery-overlay-part */
+
+   .gallery-overlay {
+       background-color: #00000096;
+       position: absolute;
+       top: 100%;
+       left: 0;
+       right: 0;
+       bottom: 0;
+       text-align: center;
+       display: flex;
+       flex-flow: column wrap;
+       justify-content: center;
+       align-content: center;
+       transition: all 1s;
+       overflow: hidden;
+
+   }
+
+   .Pizza:hover .gallery-overlay {
+       top: 0;
+   }
+
+   .Beef-steaks:hover .gallery-overlay {
+       top: 0;
+   }
+
+   .Burger:hover .gallery-overlay {
+       top: 0;
+   }
+
+   .Levitation-pizza:hover .gallery-overlay {
+       top: 0;
+   }
+
+   .Crispy-Fried-Chicken:hover .gallery-overlay {
+       top: 0;
+   }
+
+   .Frittata:hover .gallery-overlay {
+       top: 0;
+   }
+
+   .Lyulya-kebab:hover .gallery-overlay {
+       top: 0;
+   }
+
+   .gallery-overlay h2 {
+       color: #fff;
+       font-family: "Inter", sans-serif;
+       font-size: 25px;
+   }
+
+   .gallery-overlay p {
+       color: #ddd;
+       font-family: "Inter", sans-serif;
+   }
+
+
+   /* end of  Gallery-section */
+
+   /* start of contact-section */
+   #contact-section {
+
+       margin-block: 40px;
+       padding-block: 40px;
+   }
+
+   /* contact-head */
+   .contact-head {
+
+       text-align: center;
+       padding-bottom: 20px;
+       margin-bottom: 10px;
+
+   }
+
+   .contact-head h2 {
+
+       color: #7f7f90;
+       font-weight: 400;
+       font-size: 14px;
+       font-family: "Inter", sans-serif;
+       padding-bottom: 5px;
+   }
+
+   .contact-head p {
+
+       font-size: 33px;
+       font-family: "Amatic SC", sans-serif;
+       color: #37373f;
+
+   }
+
+   .contact-head p span {
+       color: maroon;
+   }
+
+   /*contact-map  */
+   iframe {
+       width: 100%;
+   }
+
+   /* contact-list */
+   .contact-list {
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+
+   }
+
+   .contact-list1 {
+       width: 49.4%;
+       padding-block: 40px;
+
+   }
+
+   .contact-list2 {
+
+       width: 49.4%;
+   }
+
+   .list1-item1 {
+       background-color: #eee;
+       display: flex;
+       align-items: center;
+       padding: 15px;
+       margin-bottom: 15px;
+
+   }
+
+   .list1-item2 {
+       background-color: #eee;
+       display: flex;
+       align-items: center;
+       padding: 15px;
+
+   }
+
+   .list2-item1 {
+       background-color: #eee;
+       display: flex;
+       align-items: center;
+       padding: 15px;
+       margin-bottom: 15px;
+
+   }
+
+   .list2-item2 {
+       background-color: #eee;
+       display: flex;
+       align-items: center;
+       padding: 15px;
+
+
+   }
+
+   .contact-list i {
+       font-size: 18px;
+       color: #fff;
+       background-color: red;
+       margin: 10px;
+       padding-block: 20px;
+       border-radius: 50%;
+   }
+
+   .contact-list h3 {
+       color: #7d7d7d;
+       font-size: 20px;
+       font-weight: 700;
+       font-family: "Inter", sans-serif;
+   }
+
+   .list2-item2 p span {
+       color: #212529;
+       font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+       font-weight: bolder;
+       font-size: 17px;
+   }
+
+   .contact-list p {
+       color: #37373f;
+       font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+   }
+
+   .list1-item2 a {
+       color: #37373f;
+       font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+   }
+
+   .list2-item1 a {
+       color: #37373f;
+       font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+   }
+
+   /* contact-form */
+   .contact-form form {
+       box-shadow: 0 0 1.875rem #00000014;
+       display: flex;
+       flex-flow: row wrap;
+       justify-content: center;
+
+   }
+
+   #user-name {
+
+       width: 48%;
+       padding: 17px;
+       border: 2px solid #eee;
+       margin-right: 10px;
+       margin-top: 20px;
+   }
+
+   #user-email {
+
+       margin-left: 10px;
+       margin-top: 20px;
+       width: 48%;
+       padding: 17px;
+       border: 2px solid #eee;
+   }
+
+   #user-subject {
+
+       padding: 17px;
+       width: 98%;
+       margin-top: 15px;
+
+       border: 2px solid #eee;
+   }
+
+   #user-message {
+
+       border: 2px solid #eee;
+       margin-top: 15px;
+       margin-bottom: 40px;
+       padding: 3px;
+
+   }
+
+   .contact-form button {
+       margin-bottom: 20px;
+       padding: 12px 40px;
+       background-color: maroon;
+       color: white;
+       transition: all 1s;
+       border-radius: 100vh;
+   }
+
+   .contact-form button:hover {
+       background-color: red;
+   }
+
+   /* end of contact-section */
+
+   /* start of footer-section */
+   #footer-section {
+       background-image: url(./../images/imgi_13_textured-metal-background.jpg);
+       background-size: cover;
+       background-position: center center;
+   }
+
+   /* footer-container */
+   #footer-section .container {
+       display: flex;
+       justify-content: start;
+       align-items: start;
+       padding-block: 40px;
+   }
+
+   /*first-section  */
+   .section1 {
+       
+       margin-bottom: 60px;
+   }
+
+   /* section1-logo */
+   .section1-logo {
+       display: flex;
+       justify-content: start;
+       align-items: center;
+       margin-bottom: 15px;
+   }
+
+   .section1-logo img {
+       width: 45px;
+       margin-right: 10px;
+   }
+
+   .section1-logo h2 {
+       font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+       font-size: 28px;
+       color: white;
+       position: relative;
+       font-weight: bold;
+   }
+
+   .section1-logo h2::after {
+       content: '';
+       background-color: red;
+       width: 5px;
+       height: 5px;
+       position: absolute;
+       top: 30px;
+       border-radius: 50%;
+   }
+
+   .section1 p {
+       color: white;
+       font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+       
+       
+   }
+
+   .section1 h3 {
+       text-align: center;
+       font-size: 18px;
+       font-weight: bold;
+       padding: 10px;
+       border-bottom: 2px solid #ddd6;
+       font-family: "Inter", sans-serif;
+       margin-bottom: 15px;
+       color: white;
+       width: 100%;
+   }
+
+   .section1-media {
+       display: flex;
+       justify-content: space-around;
+
+   }
+
+   /* section1-media */
+   .section1-media a {
+       color: white;
+       font-size: 24px;
+       font-weight: 400;
+       font-family: "Font Awesome 6 Brands";
+
+   }
+
+   /* second-section  */
+   .section2 {
+       padding-inline: 20px;
+   }
+
+
+   .section2-head h3 {
+       font-size: 18px;
+       font-family: "Inter", sans-serif;
+       font-weight: bold;
+       color: white;
+   }
+
+   .section2-head p {
+       color: white;
+       font-family: "Inter", sans-serif;
+       padding: 10px 5px 15px;
+
+   }
+
+   /* section2-form */
+   .section2-form form{
+    display: flex;
+   }
+
+   #email-address {
+       padding: 15px;
+       width: 80%;
+       margin-right: 5px;
+
+   }
+
+   .section2-form button {
+       background-color: darkred;
+       padding: 15px;
+       color: white;
+       font-size: 13px;
+       width: 19%;
+       transition: all 400ms;
+   }
+
+   .section2-form button:hover {
+       background-color: red;
+   }
+
+
+   /* section2-list */
+   .section2 h3 {
+       font-size: 18px;
+       font-weight: bold;
+       font-family: "Inter", sans-serif;
+       color: white;
+       padding-top: 15px;
+       padding-bottom: 10px;
+       margin-top: 20 px;
+
+   }
+
+   .section2-list {
+       display: flex;
+       justify-content: space-between;
+       gap: 0 20px;
+
+   }
+
+   .links1 {
+       padding: 10px;
+       width: 49%;
+
+   }
+
+   .links1 li {
+       padding: 5px;
+       transition: all 400ms;
+   }
+     .links1 li i{
+        color: white;
+     }
+
+   .links1 li:hover {
+       transform: scale(1.09) translateX(25px);
+       background-color: #37373f;
+
+   }
+
+   .links1 li a {
+       color: white;
+       font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+   }
+
+   .links2 {
+       padding: 10px;
+       width: 49%;
+
+   }
+
+   .links2 li {
+       padding: 5px;
+       transition: all 400ms;
+   }
+    .links2 li i{
+        color: white;
+    }
+
+   .links2 li:hover {
+       transform: scale(1.09) translateX(25px);
+       background-color: #37373f;
+   }
+
+
+   .links2 li a {
+       color: white;
+       font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+   }
+
+
+   /* third-section */
+   .section3 {
+    
+   }
+
+   /* section3 -head */
+   .section3 h3 {
+       color: white;
+       font-size: 18px;
+       font-family: "Inter", sans-serif;
+       font-weight: bold;
+       padding-bottom: 10px;
+   }
+
+   /* .section3-list */
+   .section3-list li {
+       padding: 5px;
+   }
+
+   .section3-list i {
+       color: darkred;
+       font-size: 20px;
+       font-weight: 900px;
+
+   }
+
+   .section3-list span {
+       color: white;
+       font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+   }
+
+   .section3-list a {
+       color: white;
+       font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+   }
+
+   /* end of footer-section */

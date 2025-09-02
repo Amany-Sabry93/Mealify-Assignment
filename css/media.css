@@ -1,0 +1,537 @@
+                                           /*XS===> Hint: Smart Watches   */
+                                           @media all and (width<640px) {
+
+                                               /* start of nav-section */
+                                               .nav-section {
+                                                   padding: 0px;
+                                                   margin: 0;
+                                               }
+
+                                               .nav-section .container {
+                                                   width: 100%;
+                                               }
+
+                                               .nav-links {
+                                                   width: 70%;
+                                               }
+
+                                               .nav-links ul {
+                                                   display: flex;
+                                                   flex-flow: column;
+                                                   justify-content: start;
+                                                   align-items: center;
+                                               }
+
+                                               /* start of home-section */
+                                               #home-section {
+                                                   height: 152vh;
+                                               }
+
+                                               #home-section .container {
+                                                   display: flex;
+                                                   flex-direction: column-reverse;
+                                                   justify-content: end;
+                                                   width: 100%;
+                                                   padding-left: 10px;
+                                                   padding-right: 10px;
+                                                   padding-bottom: 40px;
+                                               }
+
+                                               .home-image {
+                                                   width: 100%;
+
+                                               }
+
+                                               .home-content {
+                                                   width: 100%;
+                                                   text-align: center;
+
+                                               }
+
+                                               .home-content h2 {
+                                                   font-size: 35px;
+                                               }
+
+                                               /* start of chefs-section */
+                                               .chefs-head p {
+                                                   font-size: 35px;
+                                               }
+
+                                               #chefs-section .container {
+                                                   display: flex;
+                                                   flex-direction: column;
+                                                   width: 100%;
+                                               }
+
+                                               .item1-outter,
+                                               .item2-outter,
+                                               .item3-outter {
+                                                   width: 100%;
+                                               }
+
+                                               .item1-text p,
+                                               .item2-text p,
+                                               .item3-text p {
+                                                   padding-inline: 30px;
+                                               }
+
+                                               /* end of chefs-section */
+
+                                               /* start of Gallery-section */
+                                               .gallery-head p {
+                                                   font-size: 30px;
+                                               }
+
+                                               #gallery-section .container {
+                                                   width: 100%;
+                                                   height: 200vh;
+                                                   display: grid;
+                                                   grid-template-columns:  1fr;
+                                                   
+
+
+
+
+
+
+
+                                               }
+
+                                               /* end of  Gallery-section */
+
+                                               /* start of contact-section */
+                                               #contact-section .container {
+                                                   width: 100%;
+                                               }
+
+                                               .contact-list {
+                                                   display: flex;
+                                                   flex-direction: column;
+                                                   justify-content: center;
+                                                   align-items: center;
+
+                                               }
+
+                                               .contact-list1 {
+
+                                                   width: 100%;
+                                                   padding-block: 20px;
+                                               }
+
+                                               .contact-list2 {
+                                                   width: 100%;
+                                               }
+
+                                               #user-name {
+                                                   width: 100%;
+                                                   margin-right: 0;
+                                               }
+
+                                               #user-email {
+                                                   width: 100%;
+                                                   margin-left: 0;
+                                               }
+
+                                               #user-subject {
+                                                   width: 100%;
+                                               }
+
+                                               /* end of contact-section */
+
+                                               /* start of footer-section */
+                                               #footer-section .container {
+                                                   width: 100%;
+                                                   display: flex;
+                                                   flex-direction: column;
+                                                   p
+                                               }
+
+                                               .section1 {
+                                                   width: 100%;
+                                               }
+
+                                               .section3 {
+                                                   width: 100%;
+                                               }
+
+                                               .section2 {
+                                                   width: 100%;
+                                               }
+
+                                               .section2-form form {
+                                                   display: flex;
+                                                   flex-direction: column;
+                                                   justify-content: space-between;
+                                               }
+
+                                               #email-address {
+                                                   width: 80%;
+                                                   padding: 10px;
+
+                                               }
+
+                                               .section2-form button {
+                                                   width: 19%;
+                                                   padding: 10px;
+
+                                               }
+
+                                           }
+
+                                           /* sm===> Hint: Smart Phones */
+
+                                           @media all and (640px <=width < 768px) {
+
+                                               /* start of nav-section */
+                                               .nav-section {
+                                                   padding: 0px;
+                                                   margin: 0;
+                                               }
+
+                                               .nav-section .container {
+                                                   width: 100%;
+                                               }
+
+                                               .nav-links {
+                                                   width: 70%;
+                                               }
+
+                                               .nav-links ul {
+                                                   display: flex;
+                                                   flex-flow: column;
+                                                   justify-content: start;
+                                                   align-items: center;
+                                               }
+
+                                               /* start of home-section */
+                                               #home-section {
+                                                   height: 152vh;
+                                               }
+
+                                               #home-section .container {
+                                                   display: flex;
+                                                   flex-direction: column-reverse;
+                                                   justify-content: end;
+                                                   width: 100%;
+                                                   padding-left: 40px;
+                                                   padding-right: 40px;
+                                                   padding-bottom: 40px;
+                                               }
+
+                                               .home-image {
+                                                   width: 100%;
+
+                                               }
+
+                                               .home-content {
+                                                   width: 100%;
+                                                   text-align: center;
+
+                                               }
+
+                                               .home-content h2 {
+                                                   font-size: 35px;
+                                               }
+
+                                               /* start of chefs-section */
+                                               .chefs-head p {
+                                                   font-size: 35px;
+                                               }
+
+                                               #chefs-section .container {
+                                                   display: flex;
+                                                   flex-direction: column;
+                                                   width: 100%;
+                                                   padding-left: 40px;
+                                                   padding-right: 40px;
+                                               }
+
+                                               .item1-outter,
+                                               .item2-outter,
+                                               .item3-outter {
+                                                   width: 100%;
+                                               }
+
+                                               .item1-text p,
+                                               .item2-text p,
+                                               .item3-text p {
+                                                   padding-inline: 30px;
+                                               }
+
+                                               /* end of chefs-section */
+                                               /* start of Gallery-section */
+                                               .gallery-head p {
+                                                   font-size: 30px;
+                                               }
+
+                                               #gallery-section .container {
+                                                   width: 100%;
+                                                   height: 200vh;
+                                                   padding-left: 40px;
+                                                   padding-right: 40px;
+
+                                                   display: grid;
+                                                   grid-template-columns: 1fr 1fr 1fr 1fr;
+
+
+
+
+
+
+                                               }
+
+                                               /* end of  Gallery-section */
+                                               /* start of contact-section */
+                                               #contact-section .container {
+                                                   width: 100%;
+                                                   padding-left: 40px;
+                                                   padding-right: 40px;
+
+                                               }
+
+                                               .contact-list {
+                                                   display: flex;
+                                                   flex-direction: column;
+                                                   justify-content: center;
+                                                   align-items: center;
+
+                                               }
+
+                                               .contact-list1 {
+
+                                                   width: 100%;
+                                                   padding-block: 20px;
+                                               }
+
+                                               .contact-list2 {
+                                                   width: 100%;
+                                               }
+
+                                               #user-name {
+                                                   width: 100%;
+                                                   margin-right: 0;
+                                               }
+
+                                               #user-email {
+                                                   width: 100%;
+                                                   margin-left: 0;
+                                               }
+
+                                               #user-subject {
+                                                   width: 100%;
+                                               }
+
+                                               /* end of contact-section */
+
+                                               /* start of footer-section */
+                                               #footer-section .container {
+                                                   width: 100%;
+                                                   padding-left: 40px;
+                                                   padding-right: 40px;
+
+                                                   display: flex;
+                                                   flex-direction: column;
+                                               }
+
+                                               .section1 {
+                                                   width: 100%;
+                                               }
+
+                                               .section3 {
+                                                   width: 100%;
+                                               }
+
+                                               .section2 {
+                                                   width: 100%;
+                                               }
+
+                                               .section2-form form {
+                                                   display: flex;
+                                                   justify-content: space-between;
+                                               }
+
+                                           }
+
+
+                                           /* md===> Hint: Tablets */
+                                           @media all and (768px <=width < 1024px) {
+
+                                               /* start of nav-section */
+                                               .nav-section {
+                                                   padding: 0px;
+                                                   margin: 0;
+                                               }
+
+                                               .nav-section .container {
+                                                   width: 100%;
+                                               }
+
+                                               .nav-links {
+                                                   width: 70%;
+                                               }
+
+                                               .nav-links ul {
+                                                   display: flex;
+                                                   flex-flow: column;
+                                                   justify-content: start;
+                                                   align-items: center;
+                                               }
+
+                                               /* start of home-section */
+                                               #home-section {
+                                                   height: 152vh;
+                                               }
+
+                                               #home-section .container {
+                                                   display: flex;
+                                                   flex-direction: column-reverse;
+                                                   justify-content: end;
+                                                   width: 100%;
+                                                   padding-left: 40px;
+                                                   padding-right: 40px;
+                                                   padding-bottom: 40px;
+                                               }
+
+                                               .home-image {
+                                                   width: 100%;
+
+                                               }
+
+                                               .home-content {
+                                                   width: 100%;
+                                                   text-align: center;
+
+                                               }
+
+                                               .home-content h2 {
+                                                   font-size: 35px;
+                                               }
+
+                                               /* start of chefs-section */
+                                               .chefs-head p {
+                                                   font-size: 35px;
+                                               }
+
+                                               #chefs-section .container {
+                                                   display: flex;
+                                                   flex-flow: row wrap;
+                                                   width: 100%;
+                                                   padding-left: 40px;
+                                                   padding-right: 40px;
+                                               }
+
+                                               .item1-outter,
+                                               .item2-outter,
+                                               .item3-outter {
+                                                   width: 50%;
+                                               }
+
+                                               .item1-text p,
+                                               .item2-text p,
+                                               .item3-text p {
+                                                   padding-inline: 30px;
+                                               }
+
+                                               /* end of chefs-section */
+                                               /* start of Gallery-section */
+                                               .gallery-head p {
+                                                   font-size: 30px;
+                                               }
+
+                                               #gallery-section .container {
+                                                   width: 100%;
+                                                   height: 200vh;
+                                                   padding-left: 40px;
+                                                   padding-right: 40px;
+
+                                                   display: grid;
+                                                   grid-template-columns: 1fr 1fr 1fr 1fr;
+
+
+
+
+
+
+                                               }
+
+                                               /* end of  Gallery-section */
+                                               /* start of contact-section */
+                                               #contact-section .container {
+                                                   width: 100%;
+                                                   padding-left: 40px;
+                                                   padding-right: 40px;
+
+                                               }
+
+
+                                               .contact-list1 {
+
+                                                   width: 100%;
+                                                   padding-block: 20px;
+                                                   margin-right: 15px;
+                                               }
+
+                                               .contact-list2 {
+                                                   width: 100%;
+                                               }
+
+                                               #user-name {
+                                                   width: 100%;
+                                                   margin-right: 0;
+                                               }
+
+                                               #user-email {
+                                                   width: 100%;
+                                                   margin-left: 0;
+                                               }
+
+                                               #user-subject {
+                                                   width: 100%;
+                                               }
+
+                                               /* end of contact-section */
+                                               /* start of footer-section */
+                                               #footer-section .container {
+                                                   width: 100%;
+                                                   padding-left: 40px;
+                                                   padding-right: 40px;
+                                                   display: flex;
+                                                   flex-flow: column wrap;
+                                                   
+                                                
+
+                                               }
+
+                                               .section1 {
+                                                   width: 100%;
+                                               }
+
+                                               .section2 {
+                                                   width: 100%;
+
+                                               }
+
+                                               .section3 {
+                                                   width: 100%
+
+                                               }
+
+                                               .section2-form form {
+                                                   display: flex;
+                                                   justify-content: space-between;
+                                               }
+
+                                           }
+
+
+
+                                           /* lg===> Hint: Laptops */
+                                           @media all and (1024px <=width < 1280px) {}
+
+                                           /* xl===> Hint: Big Laptops */
+
+                                           @media all and (1280px <=width < 1536px) {}
+
+                                           /*xxl===> Hint:Samrt TV  */
+
+                                           @media all and (1530px <=width) {}
